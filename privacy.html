@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ROAM Privacy Policy — how we process personal information when you use ROAM.">
+<meta name="theme-color" content="#07080f">
+<title>Privacy Policy — ROAM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#07080f; --bg2:#0d0e1f; --border:#1a1b35;
+  --text:#e8e6f8; --text-muted:#8884b8; --text-dim:#4a4870;
+  --purple:#534AB7; --purple-mid:#7F77DD;
+  --teal:#1D9E75; --teal-mid:#5DCAA5;
+  --max:720px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:'DM Sans',-apple-system,BlinkMacSystemFont,sans-serif;
+  font-size:16px; line-height:1.7;
+  padding:0 20px 80px; -webkit-font-smoothing:antialiased;
+}
+header{
+  position:sticky; top:0; z-index:10;
+  background:rgba(7,8,15,0.92); backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border);
+  margin:0 -20px 40px; padding:16px 20px;
+}
+header .inner{
+  max-width:var(--max); margin:0 auto;
+  display:flex; align-items:center; justify-content:space-between;
+}
+.brand{
+  font-family:'Syne',sans-serif; font-weight:700;
+  font-size:20px; letter-spacing:0.02em; color:var(--text);
+  text-decoration:none;
+}
+nav a{
+  color:var(--text-muted); text-decoration:none;
+  font-size:14px; margin-left:20px; transition:color 0.15s;
+}
+nav a:hover{color:var(--purple-mid)}
+main{max-width:var(--max); margin:0 auto}
+h1{
+  font-family:'Syne',sans-serif; font-weight:700;
+  font-size:clamp(32px,6vw,44px); line-height:1.15;
+  margin-bottom:12px; letter-spacing:-0.01em;
+}
+.last-updated{
+  display:inline-block; font-size:13px; color:var(--text-muted);
+  background:var(--bg2); border:1px solid var(--border);
+  padding:6px 12px; border-radius:6px; margin-bottom:32px;
+}
+h2{
+  font-family:'Syne',sans-serif; font-weight:600;
+  font-size:22px; line-height:1.3;
+  margin-top:48px; margin-bottom:16px;
+  padding-top:24px; border-top:1px solid var(--border);
+  scroll-margin-top:80px;
+}
+h2:first-of-type{border-top:none; padding-top:0; margin-top:32px}
+h3{
+  font-family:'DM Sans',sans-serif; font-weight:600;
+  font-size:17px; margin-top:24px; margin-bottom:10px;
+  color:var(--text);
+}
+p{margin-bottom:16px; color:var(--text)}
+.in-short{
+  background:var(--bg2); border-left:3px solid var(--purple-mid);
+  padding:14px 18px; margin:16px 0 24px; border-radius:6px;
+  font-size:15px; color:var(--text-muted);
+}
+.in-short strong{color:var(--text); font-weight:600}
+ul{margin:12px 0 20px; padding-left:22px}
+li{margin-bottom:8px; color:var(--text)}
+a{color:var(--purple-mid); text-decoration:underline; text-underline-offset:2px}
+a:hover{color:var(--teal-mid)}
+.toc{
+  background:var(--bg2); border:1px solid var(--border);
+  padding:24px 28px; border-radius:10px; margin:32px 0 48px;
+}
+.toc h2{
+  font-size:14px; font-weight:600; text-transform:uppercase;
+  letter-spacing:0.1em; color:var(--text-muted);
+  border:none; padding:0; margin:0 0 16px;
+  font-family:'DM Sans',sans-serif;
+}
+.toc ol{list-style:none; padding:0; counter-reset:toc}
+.toc li{
+  counter-increment:toc; margin-bottom:10px;
+  padding-left:32px; position:relative; font-size:15px;
+}
+.toc li::before{
+  content:counter(toc,decimal-leading-zero);
+  position:absolute; left:0; top:0;
+  color:var(--text-dim); font-variant-numeric:tabular-nums;
+  font-size:13px;
+}
+.toc a{color:var(--text); text-decoration:none}
+.toc a:hover{color:var(--purple-mid)}
+.address-block{
+  background:var(--bg2); border:1px solid var(--border);
+  padding:16px 20px; border-radius:8px; margin:16px 0;
+  font-size:15px; line-height:1.6;
+}
+.placeholder{
+  color:var(--teal-mid); font-family:ui-monospace,Menlo,monospace;
+  font-size:13px; background:rgba(29,158,117,0.1);
+  padding:2px 6px; border-radius:4px;
+}
+footer{
+  max-width:var(--max); margin:80px auto 0;
+  padding-top:32px; border-top:1px solid var(--border);
+  color:var(--text-dim); font-size:13px; text-align:center;
+}
+@media (max-width:540px){
+  body{padding:0 16px 60px; font-size:15px}
+  header{margin:0 -16px 32px; padding:14px 16px}
+  nav a{margin-left:14px; font-size:13px}
+  .toc{padding:20px}
+  h2{font-size:20px; margin-top:40px}
+}
+@media print{
+  header{position:static; background:none; border:none}
+  body{background:#fff; color:#000; padding:0}
+  .in-short,.toc,.address-block{background:none; border-color:#ccc}
+  a{color:#000}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="inner">
+    <a href="/" class="brand">ROAM</a>
+    <nav>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<h1>Privacy Policy</h1>
+<span class="last-updated">Last updated April 21, 2026</span>
+
+<p>This Privacy Notice for Mataeus Costa (doing business as ROAM) ("we," "us," or "our") describes how and why we access, collect, store, use, and/or share ("process") your personal information when you use our services ("Services"), including when you:</p>
+
+<ul>
+  <li>Download and use our mobile application (ROAM), or any other application of ours that links to this Privacy Notice</li>
+  <li>Use ROAM. ROAM is a social travel application that allows users to collect countries they have visited, share geo-verified posts from their travels, connect with other travelers, and visualize their travel history on an interactive globe. Users can claim countries they have visited, post photos and captions tagged to specific locations, and follow other travelers to see their journeys.</li>
+  <li>Engage with us in other related ways, including any marketing or events.</li>
+</ul>
+
+<p>Questions or concerns? Reading this Privacy Notice will help you understand your privacy rights and choices. If you do not agree with our policies and practices, please do not use our Services. If you have questions, contact us at <a href="mailto:roam.travel.social@gmail.com">roam.travel.social@gmail.com</a>.</p>
+
+<h2 id="summary">Summary of Key Points</h2>
+
+<div class="in-short"><strong>What personal information do we process?</strong> We process information you provide (such as your username, email, home city, and posts) and limited technical information collected automatically (such as device identifiers and IP address).</div>
+
+<div class="in-short"><strong>Do we process any sensitive personal information?</strong> No.</div>
+
+<div class="in-short"><strong>Do we collect any information from third parties?</strong> We receive limited profile information from Apple or Google only when you choose to sign in using Apple Sign In or Google Sign In.</div>
+
+<div class="in-short"><strong>How do we process your information?</strong> To create and maintain your account, provide Services, verify post locations, communicate with you, keep the Services secure, and comply with law.</div>
+
+<div class="in-short"><strong>When and with whom do we share personal information?</strong> With a small set of infrastructure providers (Supabase, OpenCage, Mapbox, Cloudflare) and with other users through content you choose to make public in the app.</div>
+
+<div class="in-short"><strong>How do we keep your information safe?</strong> Through encryption in transit, access controls, and reasonable technical and organizational measures. No system is 100% secure.</div>
+
+<div class="in-short"><strong>What are your rights?</strong> Depending on where you live, you may have rights to access, correct, delete, or port your personal information, and to withdraw consent.</div>
+
+<div class="in-short"><strong>How do you exercise your rights?</strong> Email us at <a href="mailto:roam.travel.social@gmail.com">roam.travel.social@gmail.com</a> or delete your account in-app via Settings.</div>
+
+<nav class="toc" aria-label="Table of contents">
+  <h2>Table of Contents</h2>
+  <ol>
+    <li><a href="#section-1">What information do we collect?</a></li>
+    <li><a href="#section-2">How do we process your information?</a></li>
+    <li><a href="#section-3">What legal bases do we rely on to process your personal information?</a></li>
+    <li><a href="#section-4">When and with whom do we share your personal information?</a></li>
+    <li><a href="#section-5">How do we handle Apple and Google Sign In?</a></li>
+    <li><a href="#section-6">Is your information transferred internationally?</a></li>
+    <li><a href="#section-7">How long do we keep your information?</a></li>
+    <li><a href="#section-8">How do we keep your information safe?</a></li>
+    <li><a href="#section-9">Do we collect information from minors?</a></li>
+    <li><a href="#section-10">What are your privacy rights?</a></li>
+    <li><a href="#section-11">Controls for Do-Not-Track features</a></li>
+    <li><a href="#section-12">Do United States residents have specific privacy rights?</a></li>
+    <li><a href="#section-13">Do we make updates to this notice?</a></li>
+    <li><a href="#section-14">How can you contact us about this notice?</a></li>
+    <li><a href="#section-15">How can you review, update, or delete the data we collect from you?</a></li>
+  </ol>
+</nav>
+
+<h2 id="section-1">1. What Information Do We Collect?</h2>
+
+<h3>Personal information you disclose to us</h3>
+<div class="in-short"><strong>In Short:</strong> We collect personal information that you provide to us directly.</div>
+
+<p>We collect personal information that you voluntarily provide to us when you register for the Services, create content, or contact us. This includes:</p>
+
+<ul>
+  <li><strong>Account information:</strong> username, email address, home city, home coordinates (derived from your home city), and a profile color you choose.</li>
+  <li><strong>Post content:</strong> photos, captions, GPS coordinates of the post location, country code, city, and tags (view, food, try, know, nature, stay, avoid).</li>
+  <li><strong>Claimed countries:</strong> the list of countries you have marked as visited, along with whether each was geo-verified at the time of posting or added through self-claim (backtracking).</li>
+  <li><strong>Connections:</strong> the list of other ROAM users you follow and who follow you.</li>
+  <li><strong>Communications:</strong> any content of emails or messages you send us.</li>
+</ul>
+
+<p><strong>Sensitive Information.</strong> We do not process sensitive personal information.</p>
+
+<p><strong>Apple and Google Sign In Data.</strong> If you register or sign in using Apple Sign In or Google Sign In, we receive limited profile information from Apple or Google, described in Section 5 below.</p>
+
+<p><strong>Application Data.</strong> When you use the ROAM mobile application, we may also collect:</p>
+
+<ul>
+  <li><strong>Geolocation Information.</strong> When you create a post, we request access to your device's GPS location in order to verify the post's country. You can enable or disable this in your device settings. If location access is disabled, you can still use the app but will not be able to create geo-verified posts.</li>
+  <li><strong>Mobile Device Access.</strong> We request access to your device's camera (to take post photos) and photo library (to select existing photos to post). You can change these permissions in your device settings at any time.</li>
+  <li><strong>Mobile Device Data.</strong> We automatically collect limited technical information about your device, including device model, operating system version, and IP address, for the purpose of operating the Services, diagnosing crashes, and preventing abuse.</li>
+  <li><strong>Push Notifications.</strong> We may request permission to send you push notifications about your account or in-app activity. You can disable push notifications in your device settings.</li>
+</ul>
+
+<h3>Information automatically collected</h3>
+<div class="in-short"><strong>In Short:</strong> Limited technical information is collected automatically when you use our Services.</div>
+
+<p>When you use the Services, we automatically collect limited technical information such as your IP address, device model, operating system, and timestamps of your activity. This information is used to operate the Services, diagnose errors, prevent abuse, and understand aggregate usage patterns. It is not used to build advertising profiles.</p>
+
+<p>We do not use third-party advertising SDKs, behavioral advertising networks, or cross-app tracking tools.</p>
+
+<h2 id="section-2">2. How Do We Process Your Information?</h2>
+
+<div class="in-short"><strong>In Short:</strong> We process your information to operate the Services, keep them secure, communicate with you, and comply with law.</div>
+
+<p>We process your personal information for the following purposes:</p>
+
+<ul>
+  <li>To create and authenticate your account.</li>
+  <li>To deliver the Services, including displaying your posts, travel history, claimed countries, and connections.</li>
+  <li>To verify the country of your posts using your GPS location at the time of posting.</li>
+  <li>To enable user-to-user interactions such as following other users and viewing shared posts.</li>
+  <li>To send administrative communications about your account, changes to our terms, and security notices.</li>
+  <li>To protect the Services against fraud, abuse, and unauthorized access, including identifying fraudulent geo-verified posts.</li>
+  <li>To understand how the Services are used in aggregate so we can improve them.</li>
+  <li>To comply with legal obligations and to protect the vital interests of users or others in emergencies.</li>
+</ul>
+
+<h2 id="section-3">3. What Legal Bases Do We Rely On to Process Your Information?</h2>
+
+<div class="in-short"><strong>In Short:</strong> We rely on consent, contract performance, legitimate interests, and legal obligations.</div>
+
+<p>If you are located in the EU, UK, or EEA, the General Data Protection Regulation (GDPR) and UK GDPR require us to identify the legal bases on which we process your personal information:</p>
+
+<ul>
+  <li><strong>Consent.</strong> When you have given us permission for a specific purpose (for example, enabling location access). You can withdraw consent at any time.</li>
+  <li><strong>Performance of a Contract.</strong> Where processing is necessary to provide the Services to you.</li>
+  <li><strong>Legitimate Interests.</strong> Where processing is necessary for our legitimate interests (such as preventing fraud, diagnosing technical problems, and improving the Services), provided those interests do not override your rights.</li>
+  <li><strong>Legal Obligations.</strong> Where we are required to process information to comply with applicable law, respond to lawful requests, or defend legal claims.</li>
+  <li><strong>Vital Interests.</strong> Where processing is necessary to protect the vital interests of a person, such as in an emergency.</li>
+</ul>
+
+<p>If you are located in Canada, we process your information with your express or implied consent, as permitted by the Personal Information Protection and Electronic Documents Act (PIPEDA). You can withdraw your consent at any time. In limited cases permitted by law (such as fraud investigation or responding to legal process), we may process your information without consent.</p>
+
+<h2 id="section-4">4. When and With Whom Do We Share Your Personal Information?</h2>
+
+<div class="in-short"><strong>In Short:</strong> We share information with a small set of infrastructure providers and with other users through content you choose to make public.</div>
+
+<p><strong>We do not sell your personal information.</strong></p>
+
+<p><strong>Infrastructure providers.</strong> We use the following third-party vendors to operate the Services. They process your information only on our behalf and under contractual obligations to protect it:</p>
+
+<ul>
+  <li>Supabase (data storage, authentication, backend infrastructure) — United States</li>
+  <li>OpenCage (reverse and forward geocoding of coordinates into country and city names) — United Kingdom</li>
+  <li>Mapbox (rendering the globe and country silhouettes) — United States</li>
+  <li>Cloudflare Images (image delivery via CDN) — global edge network</li>
+  <li>Apple and Google (only if you use Apple Sign In or Google Sign In for authentication)</li>
+</ul>
+
+<p><strong>Other users.</strong> Content you choose to share publicly in the app — such as your posts, username, profile color, claimed countries, and who you follow — is visible to other ROAM users. Do not post anything you do not want others to see.</p>
+
+<p><strong>Business transfers.</strong> If ROAM is ever sold, merged, or acquired, your information may be transferred as part of that transaction. We will notify users of any such change.</p>
+
+<p><strong>Legal requirements.</strong> We may disclose your information if required by law, legal process, or to protect the rights, property, or safety of users or others.</p>
+
+<h2 id="section-5">5. How Do We Handle Apple and Google Sign In?</h2>
+
+<div class="in-short"><strong>In Short:</strong> We receive a limited set of profile information from Apple or Google only when you choose to sign in with them.</div>
+
+<p>ROAM allows you to register and sign in using Apple Sign In or Google Sign In. When you use these options, we receive a limited set of profile information from Apple or Google, which may include:</p>
+
+<ul>
+  <li>Your name (only if you choose to share it)</li>
+  <li>Your email address (Apple Sign In may provide a relay email address instead of your real email, at your option)</li>
+  <li>A unique identifier used to link your sign-in to your ROAM account</li>
+</ul>
+
+<p>We use this information only to create and authenticate your account. We do not receive your contacts, friends list, profile photo, or any other social data from Apple or Google. We do not post anything to your Apple or Google account.</p>
+
+<p>We recommend reviewing Apple's and Google's own privacy policies to understand how they handle your information.</p>
+
+<h2 id="section-6">6. Is Your Information Transferred Internationally?</h2>
+
+<div class="in-short"><strong>In Short:</strong> Yes. Your information is processed in the United States and the United Kingdom.</div>
+
+<p>Our primary backend infrastructure (Supabase) is located in the United States. Our geocoding provider (OpenCage) is located in the United Kingdom. Regardless of your location, your information may be transferred to and processed in these countries.</p>
+
+<p>If you are located in the European Economic Area (EEA), United Kingdom, or Switzerland, please note that these countries may not offer the same level of data protection as your home country. To protect your personal information during international transfers, we rely on the European Commission's Standard Contractual Clauses (SCCs), implemented through our contracts with Supabase, OpenCage, Mapbox, and Cloudflare. Copies of our SCC-based safeguards are available upon request.</p>
+
+<h2 id="section-7">7. How Long Do We Keep Your Information?</h2>
+
+<div class="in-short"><strong>In Short:</strong> We keep your information only as long as you have an active account, unless law requires otherwise.</div>
+
+<p>We retain your personal information for as long as your ROAM account is active. When you delete your account, we delete or anonymize your personal information from our active systems, subject to:</p>
+
+<ul>
+  <li>Short-term retention in encrypted backups, which are automatically rotated and deleted on a regular schedule.</li>
+  <li>Retention required by law, such as for tax, accounting, fraud investigation, or litigation purposes.</li>
+</ul>
+
+<p>Aggregated or fully anonymized data that can no longer identify you may be retained indefinitely for analytics and product improvement.</p>
+
+<h2 id="section-8">8. How Do We Keep Your Information Safe?</h2>
+
+<div class="in-short"><strong>In Short:</strong> We use reasonable technical and organizational measures to protect your information.</div>
+
+<p>We implement encryption of data in transit (HTTPS/TLS), database-level access controls (Row Level Security), restricted access to production systems, and secure authentication tokens (ES256 JWTs). All third-party API keys that can be secured server-side are handled through server-side edge functions rather than being embedded in the mobile app.</p>
+
+<p>However, no system is 100% secure. You should use a strong password, enable two-factor authentication on your Apple or Google account if you use social sign-in, and avoid sharing your account credentials.</p>
+
+<h2 id="section-9">9. Do We Collect Information From Minors?</h2>
+
+<div class="in-short"><strong>In Short:</strong> ROAM is not intended for children under 13. We do not knowingly collect information from children under 13.</div>
+
+<p>ROAM is rated for users aged 13 and older. We do not knowingly collect, solicit, or market to children under 13 years of age. If we learn that we have collected personal information from a child under 13, we will promptly delete the account and the associated information.</p>
+
+<p>If you are between the ages of 13 and the age of majority in your jurisdiction, you represent that you have the permission of a parent or legal guardian to use the Services.</p>
+
+<p>If you are a parent or guardian and believe your child under 13 has provided us with personal information, please contact us at <a href="mailto:roam.travel.social@gmail.com">roam.travel.social@gmail.com</a> and we will take appropriate action.</p>
+
+<h2 id="section-10">10. What Are Your Privacy Rights?</h2>
+
+<div class="in-short"><strong>In Short:</strong> Depending on where you live, you may have rights to access, correct, delete, or port your information.</div>
+
+<p>If you are located in the EEA, UK, Switzerland, or Canada, you have the following rights under applicable data protection law:</p>
+
+<ul>
+  <li><strong>Access</strong> — the right to request a copy of the personal information we hold about you.</li>
+  <li><strong>Correction</strong> — the right to have inaccurate information corrected.</li>
+  <li><strong>Deletion</strong> — the right to request deletion of your information.</li>
+  <li><strong>Restriction</strong> — the right to restrict processing in certain circumstances.</li>
+  <li><strong>Portability</strong> — the right to receive your information in a portable format.</li>
+  <li><strong>Objection</strong> — the right to object to certain processing.</li>
+  <li><strong>Non-automated decision-making</strong> — you are not subject to automated decisions that produce legal or similarly significant effects.</li>
+  <li><strong>Complaint</strong> — the right to lodge a complaint with your data protection authority (in the EEA/UK) or the Federal Data Protection and Information Commissioner (in Switzerland).</li>
+</ul>
+
+<p><strong>Withdrawing consent.</strong> Where we rely on your consent to process your information, you may withdraw that consent at any time by emailing <a href="mailto:roam.travel.social@gmail.com">roam.travel.social@gmail.com</a> or by disabling the relevant permission in your device settings.</p>
+
+<p><strong>Account information.</strong> You may review and update your account information at any time in the ROAM Settings screen. You may delete your account in-app via Settings → Delete Account, or by emailing <a href="mailto:roam.travel.social@gmail.com">roam.travel.social@gmail.com</a>. After deletion, we may retain limited information to prevent fraud, comply with law, or resolve disputes.</p>
+
+<h2 id="section-11">11. Controls for Do-Not-Track Features</h2>
+
+<p>ROAM does not use behavioral advertising, cross-site tracking, or third-party analytics tools that track you across apps or websites. Because we do not track you in these ways, there is currently no industry-standard Do-Not-Track signal for us to respond to. If that changes, we will update this Privacy Notice accordingly.</p>
+
+<p>California law requires us to disclose how we respond to browser Do-Not-Track signals. Because we do not track users across apps or sites, we do not respond to DNT signals at this time.</p>
+
+<h2 id="section-12">12. Do United States Residents Have Specific Privacy Rights?</h2>
+
+<div class="in-short"><strong>In Short:</strong> Residents of California, Colorado, Connecticut, Delaware, Florida, Indiana, Iowa, Kentucky, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee, Texas, Utah, and Virginia have specific rights regarding their personal information.</div>
+
+<h3>Categories of Personal Information We Collect</h3>
+<p>In the past twelve (12) months we have collected the following categories of personal information:</p>
+
+<ul>
+  <li><strong>Category A. Identifiers</strong> — YES (username, email, IP address, unique account identifier)</li>
+  <li><strong>Category B. California Customer Records</strong> — YES (name and email only; we do not collect education, employment, or financial information)</li>
+  <li><strong>Category C. Protected classification characteristics</strong> — NO</li>
+  <li><strong>Category D. Commercial information</strong> — NO</li>
+  <li><strong>Category E. Biometric information</strong> — NO</li>
+  <li><strong>Category F. Internet or similar network activity</strong> — NO (we do not track browsing or search history)</li>
+  <li><strong>Category G. Geolocation data</strong> — YES (GPS coordinates of posts, approximate device location)</li>
+  <li><strong>Category H. Audio, electronic, sensory, or similar information</strong> — YES (photos uploaded by the user)</li>
+  <li><strong>Category I. Professional or employment-related information</strong> — NO</li>
+  <li><strong>Category J. Education information</strong> — NO</li>
+  <li><strong>Category K. Inferences</strong> — NO</li>
+  <li><strong>Category L. Sensitive personal information</strong> — NO</li>
+</ul>
+
+<p>We retain each category of personal information for as long as you have an active ROAM account, and for a limited period afterward as described in Section 7.</p>
+
+<h3>Sale and Sharing of Personal Information</h3>
+<p>We have not sold or shared personal information for targeted advertising purposes in the preceding twelve (12) months, and we do not intend to. We disclose the categories of personal information identified above to our infrastructure providers (Supabase, OpenCage, Mapbox, Cloudflare) solely for the purpose of operating the Services.</p>
+
+<h3>Your Rights</h3>
+<p>Depending on your state, you may have the right to:</p>
+<ul>
+  <li>Know whether we process your personal information</li>
+  <li>Access your personal information</li>
+  <li>Correct inaccuracies in your personal information</li>
+  <li>Request deletion of your personal information</li>
+  <li>Obtain a portable copy of your personal information</li>
+  <li>Opt out of targeted advertising, sale, or profiling (ROAM does not engage in these activities)</li>
+  <li>Non-discrimination for exercising your rights</li>
+  <li>Appeal a denied request</li>
+</ul>
+
+<h3>How to Exercise Your Rights</h3>
+<p>Email us at <a href="mailto:roam.travel.social@gmail.com">roam.travel.social@gmail.com</a> or use the in-app account deletion feature in Settings. We will verify your identity using information already associated with your account. If we cannot verify your identity, we may request additional information solely for verification purposes.</p>
+
+<p><strong>Authorized agents.</strong> You may designate an authorized agent to submit a request on your behalf, with written and signed permission from you.</p>
+
+<p><strong>Appeals.</strong> If we decline a request, you may appeal by emailing <a href="mailto:roam.travel.social@gmail.com">roam.travel.social@gmail.com</a>. If the appeal is denied, you may submit a complaint to your state attorney general.</p>
+
+<h3>California "Shine The Light" Law</h3>
+<p>California Civil Code § 1798.83 permits California residents to request, once per year, information about categories of personal information shared with third parties for direct marketing purposes. ROAM does not share personal information for third-party direct marketing.</p>
+
+<h2 id="section-13">13. Do We Make Updates to This Notice?</h2>
+
+<div class="in-short"><strong>In Short:</strong> Yes, we will update this notice as needed.</div>
+
+<p>We may update this Privacy Notice from time to time. The "Last updated" date at the top of this notice indicates when it was most recently revised. For material changes, we will notify you through the app or by email. Continued use of the Services after an update constitutes acceptance of the revised notice.</p>
+
+<h2 id="section-14">14. How Can You Contact Us About This Notice?</h2>
+
+<p>If you have questions or comments about this notice, you may contact our Data Protection Officer (DPO):</p>
+
+<p><strong>Email:</strong> <a href="mailto:roam.travel.social@gmail.com">roam.travel.social@gmail.com</a></p>
+
+<p><strong>Postal mail:</strong></p>
+<div class="address-block">
+  Mataeus Costa<br>
+  Data Protection Officer<br>
+  <span class="placeholder">3030 Breakwater Court, Unit 43</span><br>
+  Mississauga, Ontario, Canada
+</div>
+
+<h2 id="section-15">15. How Can You Review, Update, or Delete the Data We Collect From You?</h2>
+
+<p>You may:</p>
+
+<ul>
+  <li>Review and update your account information in the ROAM Settings screen.</li>
+  <li>Delete your account in-app via Settings → Delete Account. Deletion is permanent and cascades across your posts, claimed countries, connections, and profile.</li>
+  <li>Email us at <a href="mailto:roam.travel.social@gmail.com">roam.travel.social@gmail.com</a> to request access, correction, deletion, or a portable copy of your personal information.</li>
+</ul>
+
+<p>We will respond to requests within the timeframe required by applicable law.</p>
+
+<footer>
+  ROAM · Mataeus Costa · <a href="mailto:roam.travel.social@gmail.com">roam.travel.social@gmail.com</a>
+</footer>
+
+</main>
+</body>
+</html>

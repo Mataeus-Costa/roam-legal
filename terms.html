@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ROAM Terms of Service — the binding legal agreement governing your use of ROAM.">
+<meta name="theme-color" content="#07080f">
+<title>Terms of Service — ROAM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#07080f; --bg2:#0d0e1f; --border:#1a1b35;
+  --text:#e8e6f8; --text-muted:#8884b8; --text-dim:#4a4870;
+  --purple:#534AB7; --purple-mid:#7F77DD;
+  --teal:#1D9E75; --teal-mid:#5DCAA5;
+  --max:720px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:'DM Sans',-apple-system,BlinkMacSystemFont,sans-serif;
+  font-size:16px; line-height:1.7;
+  padding:0 20px 80px; -webkit-font-smoothing:antialiased;
+}
+header{
+  position:sticky; top:0; z-index:10;
+  background:rgba(7,8,15,0.92); backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border);
+  margin:0 -20px 40px; padding:16px 20px;
+}
+header .inner{
+  max-width:var(--max); margin:0 auto;
+  display:flex; align-items:center; justify-content:space-between;
+}
+.brand{
+  font-family:'Syne',sans-serif; font-weight:700;
+  font-size:20px; letter-spacing:0.02em; color:var(--text);
+  text-decoration:none;
+}
+nav a{
+  color:var(--text-muted); text-decoration:none;
+  font-size:14px; margin-left:20px; transition:color 0.15s;
+}
+nav a:hover{color:var(--purple-mid)}
+main{max-width:var(--max); margin:0 auto}
+h1{
+  font-family:'Syne',sans-serif; font-weight:700;
+  font-size:clamp(32px,6vw,44px); line-height:1.15;
+  margin-bottom:12px; letter-spacing:-0.01em;
+}
+.last-updated{
+  display:inline-block; font-size:13px; color:var(--text-muted);
+  background:var(--bg2); border:1px solid var(--border);
+  padding:6px 12px; border-radius:6px; margin-bottom:32px;
+}
+h2{
+  font-family:'Syne',sans-serif; font-weight:600;
+  font-size:22px; line-height:1.3;
+  margin-top:48px; margin-bottom:16px;
+  padding-top:24px; border-top:1px solid var(--border);
+  scroll-margin-top:80px;
+}
+h2:first-of-type{border-top:none; padding-top:0; margin-top:32px}
+h3{
+  font-family:'DM Sans',sans-serif; font-weight:600;
+  font-size:17px; margin-top:24px; margin-bottom:10px;
+  color:var(--text);
+}
+p{margin-bottom:16px; color:var(--text)}
+.legal-caps{
+  background:var(--bg2); border:1px solid var(--border);
+  padding:18px 22px; border-radius:8px; margin:20px 0;
+  font-size:14px; line-height:1.75;
+  letter-spacing:0.01em;
+}
+ul,ol{margin:12px 0 20px; padding-left:22px}
+li{margin-bottom:8px; color:var(--text)}
+a{color:var(--purple-mid); text-decoration:underline; text-underline-offset:2px}
+a:hover{color:var(--teal-mid)}
+.toc{
+  background:var(--bg2); border:1px solid var(--border);
+  padding:24px 28px; border-radius:10px; margin:32px 0 48px;
+}
+.toc h2{
+  font-size:14px; font-weight:600; text-transform:uppercase;
+  letter-spacing:0.1em; color:var(--text-muted);
+  border:none; padding:0; margin:0 0 16px;
+  font-family:'DM Sans',sans-serif;
+}
+.toc ol{list-style:none; padding:0; counter-reset:toc; margin:0}
+.toc li{
+  counter-increment:toc; margin-bottom:10px;
+  padding-left:32px; position:relative; font-size:15px;
+}
+.toc li::before{
+  content:counter(toc,decimal-leading-zero);
+  position:absolute; left:0; top:0;
+  color:var(--text-dim); font-variant-numeric:tabular-nums;
+  font-size:13px;
+}
+.toc a{color:var(--text); text-decoration:none}
+.toc a:hover{color:var(--purple-mid)}
+.address-block{
+  background:var(--bg2); border:1px solid var(--border);
+  padding:16px 20px; border-radius:8px; margin:16px 0;
+  font-size:15px; line-height:1.6;
+}
+.placeholder{
+  color:var(--teal-mid); font-family:ui-monospace,Menlo,monospace;
+  font-size:13px; background:rgba(29,158,117,0.1);
+  padding:2px 6px; border-radius:4px;
+}
+.intro-box{
+  background:var(--bg2); border:1px solid var(--border);
+  padding:20px 24px; border-radius:10px; margin:24px 0 32px;
+}
+.intro-box p{margin-bottom:12px}
+.intro-box p:last-child{margin-bottom:0}
+footer{
+  max-width:var(--max); margin:80px auto 0;
+  padding-top:32px; border-top:1px solid var(--border);
+  color:var(--text-dim); font-size:13px; text-align:center;
+}
+@media (max-width:540px){
+  body{padding:0 16px 60px; font-size:15px}
+  header{margin:0 -16px 32px; padding:14px 16px}
+  nav a{margin-left:14px; font-size:13px}
+  .toc{padding:20px}
+  h2{font-size:20px; margin-top:40px}
+  .legal-caps{padding:16px 18px; font-size:13px}
+}
+@media print{
+  header{position:static; background:none; border:none}
+  body{background:#fff; color:#000; padding:0}
+  .intro-box,.legal-caps,.toc,.address-block{background:none; border-color:#ccc}
+  a{color:#000}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="inner">
+    <a href="/" class="brand">ROAM</a>
+    <nav>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<h1>Terms of Service</h1>
+<span class="last-updated">Last updated April 21, 2026</span>
+
+<h2 id="agreement">Agreement to These Terms</h2>
+
+<p>These Terms of Service ("Terms") are a binding legal agreement between you and Mataeus Costa, a sole proprietor doing business as ROAM ("ROAM," "we," "us," or "our"), governing your access to and use of the ROAM mobile application and any related services that link to these Terms (collectively, the "Services").</p>
+
+<p>By downloading, installing, registering for, or using the Services, you agree to be bound by these Terms and our <a href="privacy.html">Privacy Policy</a>. If you do not agree, do not use the Services.</p>
+
+<div class="intro-box">
+  <p><strong>You can contact us at:</strong></p>
+  <p><strong>Email:</strong> <a href="mailto:roam.travel.social@gmail.com">roam.travel.social@gmail.com</a></p>
+  <p><strong>Postal mail:</strong> Mataeus Costa, <span class="placeholder">3030 Breakwater Court, Unit 43</span>, Mississauga, Ontario, Canada</p>
+</div>
+
+<p>We may update these Terms at any time. Material changes will be communicated through the app or by email. Your continued use of the Services after an update constitutes acceptance of the revised Terms. The "Last updated" date above indicates when the Terms were last revised.</p>
+
+<nav class="toc" aria-label="Table of contents">
+  <h2>Table of Contents</h2>
+  <ol>
+    <li><a href="#section-1">Eligibility and Accounts</a></li>
+    <li><a href="#section-2">The Services</a></li>
+    <li><a href="#section-3">User Content and License</a></li>
+    <li><a href="#section-4">Geo-Verification and Location Data</a></li>
+    <li><a href="#section-5">Prohibited Activities</a></li>
+    <li><a href="#section-6">Intellectual Property</a></li>
+    <li><a href="#section-7">DMCA / Copyright Infringement</a></li>
+    <li><a href="#section-8">Termination</a></li>
+    <li><a href="#section-9">Apple and Google App Store Terms</a></li>
+    <li><a href="#section-10">Disclaimers</a></li>
+    <li><a href="#section-11">Limitation of Liability</a></li>
+    <li><a href="#section-12">Indemnification</a></li>
+    <li><a href="#section-13">Dispute Resolution and Arbitration</a></li>
+    <li><a href="#section-14">Governing Law</a></li>
+    <li><a href="#section-15">Export and Sanctions Compliance</a></li>
+    <li><a href="#section-16">Modifications to the Services</a></li>
+    <li><a href="#section-17">Electronic Communications</a></li>
+    <li><a href="#section-18">Miscellaneous</a></li>
+    <li><a href="#section-19">Contact</a></li>
+  </ol>
+</nav>
+
+<h2 id="section-1">1. Eligibility and Accounts</h2>
+
+<p><strong>Minimum age.</strong> You must be at least 13 years old to use the Services. If you are between 13 and the age of majority in your jurisdiction (typically 18), you represent that you have the consent of a parent or legal guardian to use the Services and that they have reviewed these Terms and our Privacy Policy on your behalf.</p>
+
+<p>We do not knowingly permit children under 13 to use the Services. If we learn that a user is under 13, we will terminate the account and delete associated data.</p>
+
+<p><strong>Account registration.</strong> To use most features of the Services, you must create an account. You agree to:</p>
+
+<ul>
+  <li>Provide accurate and current information;</li>
+  <li>Keep your login credentials secure and confidential;</li>
+  <li>Not share your account with anyone else;</li>
+  <li>Notify us promptly of any unauthorized access to your account.</li>
+</ul>
+
+<p>You are responsible for all activity that occurs under your account. We may use third-party authentication providers (Apple Sign In, Google Sign In) as described in our Privacy Policy.</p>
+
+<p><strong>Account accuracy.</strong> If you provide information that is false, outdated, or incomplete, we may suspend or terminate your account.</p>
+
+<h2 id="section-2">2. The Services</h2>
+
+<p>ROAM is a mobile social application that allows users to:</p>
+
+<ul>
+  <li>Claim countries they have visited;</li>
+  <li>Post photos, captions, and location-tagged content from their travels;</li>
+  <li>View other users' travel histories on an interactive globe;</li>
+  <li>Connect with and follow other travelers.</li>
+</ul>
+
+<p>The Services are provided for personal, non-commercial use. Features, availability, and appearance may change over time.</p>
+
+<p>We do not guarantee the accuracy of user-submitted content, including self-claimed country visits or user captions. Verified posts are verified only in the sense that the device's GPS confirmed the user was in the claimed country at the time of posting; we do not guarantee the authenticity, truthfulness, or legality of any user content.</p>
+
+<h2 id="section-3">3. User Content and License</h2>
+
+<p><strong>Your content.</strong> You retain all ownership rights to the photos, captions, posts, and other content you submit to the Services ("User Content").</p>
+
+<p><strong>License you grant to ROAM.</strong> By submitting User Content, you grant ROAM a non-exclusive, worldwide, royalty-free, sublicensable, and transferable license to host, store, display, reproduce, modify (for formatting/compression), distribute, and publicly perform your User Content for the purposes of:</p>
+
+<ul>
+  <li>Operating, developing, and improving the Services;</li>
+  <li>Displaying your User Content to other users according to your settings;</li>
+  <li>Promoting the Services, including in App Store listings, marketing materials, social media, and press coverage.</li>
+</ul>
+
+<p>This license continues for as long as your User Content remains on the Services. When you delete your User Content or account, we will remove the User Content from active display within a reasonable time, subject to backup retention described in our Privacy Policy. The license terminates when your content is fully removed from our systems, except for:</p>
+
+<ul>
+  <li>Content already shared with other users who have their own copies;</li>
+  <li>Aggregated or anonymized data that can no longer identify you.</li>
+</ul>
+
+<p><strong>Your representations.</strong> By submitting User Content, you represent and warrant that:</p>
+
+<ul>
+  <li>You own the content or have all necessary rights to submit it;</li>
+  <li>Your content does not infringe any third party's intellectual property, privacy, publicity, or other rights;</li>
+  <li>Your content complies with these Terms and applicable law;</li>
+  <li>Any people identifiable in your content have consented to being photographed and displayed on the Services.</li>
+</ul>
+
+<p><strong>Feedback.</strong> If you submit suggestions, ideas, or feedback about the Services, you grant ROAM a perpetual, irrevocable, royalty-free license to use that feedback for any purpose without compensation.</p>
+
+<h2 id="section-4">4. Geo-Verification and Location Data</h2>
+
+<p>ROAM's geo-verification feature uses your device's GPS coordinates at the time a post is created to confirm the country where the post was taken. By using the geo-verification feature, you:</p>
+
+<ul>
+  <li>Consent to ROAM accessing your device's precise location while creating a post;</li>
+  <li>Acknowledge that GPS accuracy depends on your device and environmental conditions, and ROAM is not liable for errors in location determination;</li>
+  <li>Agree not to falsify, spoof, or manipulate location data in any way (see Section 5).</li>
+</ul>
+
+<p>You may opt out of location access at any time in your device settings, but some features (including geo-verified posts) will be unavailable.</p>
+
+<h2 id="section-5">5. Prohibited Activities</h2>
+
+<p>You agree not to:</p>
+
+<h3>Fraud and manipulation:</h3>
+<ul>
+  <li>Use any GPS-spoofing tool, location emulator, VPN location masking, or other method to falsify your location or create fraudulent geo-verified posts;</li>
+  <li>Create multiple accounts to circumvent bans or inflate metrics;</li>
+  <li>Impersonate any person or entity, or misrepresent your affiliation with any person or entity.</li>
+</ul>
+
+<h3>Content violations:</h3>
+<ul>
+  <li>Post content that is illegal, harmful, threatening, abusive, harassing, defamatory, obscene, hateful, sexually explicit, or invasive of another's privacy;</li>
+  <li>Post content depicting minors in a sexual, exploitative, or endangering manner;</li>
+  <li>Post content that promotes violence, terrorism, or discrimination based on race, ethnicity, religion, gender, sexual orientation, disability, or other protected characteristic;</li>
+  <li>Post content that infringes any third party's intellectual property, privacy, publicity, or other rights;</li>
+  <li>Post spam, chain messages, or unsolicited advertising.</li>
+</ul>
+
+<h3>Security and technical abuse:</h3>
+<ul>
+  <li>Reverse engineer, decompile, disassemble, or attempt to extract the source code of the Services;</li>
+  <li>Access the Services through any automated means (bots, scrapers, scripts) other than those we explicitly authorize;</li>
+  <li>Scrape, harvest, or systematically collect data from the Services, including other users' information;</li>
+  <li>Interfere with, disrupt, or attempt to overload the Services or their infrastructure;</li>
+  <li>Introduce viruses, malware, or any harmful code;</li>
+  <li>Bypass, disable, or attempt to circumvent any security or access-control features;</li>
+  <li>Use the Services to harass, stalk, track, or surveil any person.</li>
+</ul>
+
+<h3>Account abuse:</h3>
+<ul>
+  <li>Share, sell, or transfer your account to another person;</li>
+  <li>Collect other users' personal information for any purpose not expressly authorized by these Terms;</li>
+  <li>Use the Services for any commercial purpose not authorized by us in writing.</li>
+</ul>
+
+<p>Violating any of these prohibitions is grounds for immediate account termination and may result in legal action.</p>
+
+<h2 id="section-6">6. Intellectual Property</h2>
+
+<p><strong>ROAM's content.</strong> All content created by ROAM — including the ROAM name and logo, app design, globe visualizations, country cards, continent cards, icons, typography, and underlying software — is owned by Mataeus Costa or licensed to us, and is protected by copyright, trademark, and other intellectual property laws.</p>
+
+<p><strong>Your license to use the Services.</strong> We grant you a limited, revocable, non-exclusive, non-transferable license to use the Services for your personal, non-commercial use, subject to these Terms.</p>
+
+<p><strong>Restrictions.</strong> You may not copy, modify, distribute, sell, publicly display, create derivative works from, or exploit any part of the Services or its content, except as expressly permitted by these Terms or applicable law.</p>
+
+<p>All rights not expressly granted are reserved.</p>
+
+<h2 id="section-7">7. DMCA / Copyright Infringement</h2>
+
+<p>If you believe User Content on the Services infringes your copyright, send a notice to our designated DMCA agent containing:</p>
+
+<ol>
+  <li>A physical or electronic signature of the copyright owner or authorized agent;</li>
+  <li>Identification of the copyrighted work claimed to be infringed;</li>
+  <li>Identification of the allegedly infringing material and information sufficient to locate it;</li>
+  <li>Your contact information (address, phone, email);</li>
+  <li>A statement that you have a good-faith belief that use of the material is not authorized;</li>
+  <li>A statement, under penalty of perjury, that the information is accurate and you are authorized to act on behalf of the copyright owner.</li>
+</ol>
+
+<p><strong>DMCA Agent:</strong></p>
+<div class="address-block">
+  Mataeus Costa<br>
+  <span class="placeholder">3030 Breakwater Court, Unit 43</span><br>
+  Mississauga, Ontario, Canada<br>
+  Email: <a href="mailto:roam.travel.social@gmail.com">roam.travel.social@gmail.com</a>
+</div>
+
+<p>We will respond to valid DMCA notices by removing or disabling access to allegedly infringing content. Repeat infringers will have their accounts terminated.</p>
+
+<p>Counter-notices may be submitted to the same address.</p>
+
+<h2 id="section-8">8. Termination</h2>
+
+<p><strong>By you.</strong> You may stop using the Services at any time and delete your account via Settings → Delete Account in the app.</p>
+
+<p><strong>By us.</strong> We may suspend or terminate your account, with or without notice, if we believe you have violated these Terms or applicable law, or if continuing to provide Services to you creates risk for ROAM or other users.</p>
+
+<p><strong>Effect of termination.</strong> Upon termination:</p>
+
+<ul>
+  <li>Your right to use the Services ends immediately;</li>
+  <li>Your User Content is removed from active display (subject to backup retention and content already distributed to other users per Section 3);</li>
+  <li>Sections that by their nature should survive termination (including Sections 3, 6, 10, 11, 12, 13, 14, 15) will survive.</li>
+</ul>
+
+<p>We may retain limited information as required by law or as described in our Privacy Policy.</p>
+
+<h2 id="section-9">9. Apple and Google App Store Terms</h2>
+
+<p>If you downloaded ROAM from the Apple App Store, the following additional terms apply:</p>
+
+<ul>
+  <li>These Terms are between you and ROAM only, not with Apple. Apple is not responsible for the Services or their content.</li>
+  <li>Apple has no obligation to provide maintenance or support for the Services.</li>
+  <li>If the Services fail to conform to any applicable warranty, you may notify Apple, and Apple will refund the purchase price (if any). To the maximum extent permitted by law, Apple has no other warranty obligation with respect to the Services.</li>
+  <li>ROAM, not Apple, is responsible for addressing any claims relating to the Services, including product liability, failure to conform to legal requirements, and claims arising under consumer protection or similar legislation.</li>
+  <li>ROAM, not Apple, is responsible for investigating and resolving any third-party claim that the Services infringe intellectual property rights.</li>
+  <li>You represent that you are not located in a country subject to a U.S. government embargo or designated by the U.S. government as a "terrorist-supporting" country, and are not on any U.S. government list of prohibited or restricted parties.</li>
+  <li>Apple and its subsidiaries are third-party beneficiaries of these Terms and may enforce them against you.</li>
+</ul>
+
+<p>If you downloaded ROAM from Google Play, you acknowledge that your use is also governed by Google Play's terms. ROAM, not Google, is solely responsible for the Services.</p>
+
+<h2 id="section-10">10. Disclaimers</h2>
+
+<div class="legal-caps">
+<p>THE SERVICES ARE PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. TO THE FULLEST EXTENT PERMITTED BY LAW, ROAM DISCLAIMS ALL WARRANTIES, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, AND ANY WARRANTIES ARISING FROM COURSE OF DEALING OR USAGE OF TRADE.</p>
+
+<p>WE DO NOT WARRANT THAT:</p>
+<ul>
+  <li>THE SERVICES WILL BE UNINTERRUPTED, ERROR-FREE, OR SECURE;</li>
+  <li>ANY DEFECTS WILL BE CORRECTED;</li>
+  <li>LOCATION DETERMINATION WILL BE ACCURATE IN ALL CASES;</li>
+  <li>USER-SUBMITTED CONTENT IS ACCURATE, TRUTHFUL, OR LAWFUL;</li>
+  <li>THE SERVICES WILL BE COMPATIBLE WITH YOUR DEVICE.</li>
+</ul>
+
+<p>TRAVEL-RELATED CONTENT ON THE SERVICES (INCLUDING USER POSTS, TAGS SUCH AS "AVOID," AND OTHER TRAVELER COMMENTARY) IS USER-GENERATED OPINION, NOT PROFESSIONAL TRAVEL ADVICE. YOU ARE SOLELY RESPONSIBLE FOR RESEARCHING, PLANNING, AND ASSESSING THE SAFETY OF ANY TRAVEL YOU UNDERTAKE. ROAM DOES NOT ENDORSE, VERIFY, OR RECOMMEND ANY LOCATION, ESTABLISHMENT, OR ACTIVITY APPEARING ON THE SERVICES.</p>
+</div>
+
+<h2 id="section-11">11. Limitation of Liability</h2>
+
+<div class="legal-caps">
+<p>TO THE FULLEST EXTENT PERMITTED BY LAW, ROAM, ITS OWNER, AGENTS, AND AFFILIATES WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF PROFITS, REVENUE, DATA, OR BUSINESS OPPORTUNITY, ARISING OUT OF OR RELATED TO YOUR USE OF THE SERVICES, EVEN IF WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.</p>
+
+<p>IN ANY EVENT, OUR TOTAL AGGREGATE LIABILITY TO YOU FOR ANY AND ALL CLAIMS ARISING OUT OF OR RELATED TO THESE TERMS OR THE SERVICES WILL NOT EXCEED THE LESSER OF (A) THE AMOUNT YOU HAVE PAID ROAM IN THE PRECEDING TWELVE (12) MONTHS, OR (B) ONE HUNDRED U.S. DOLLARS ($100).</p>
+
+<p>SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR LIMITATION OF CERTAIN DAMAGES. IF THESE LAWS APPLY TO YOU, SOME OR ALL OF THE ABOVE LIMITATIONS MAY NOT APPLY, AND YOU MAY HAVE ADDITIONAL RIGHTS.</p>
+</div>
+
+<h2 id="section-12">12. Indemnification</h2>
+
+<p>You agree to defend, indemnify, and hold harmless ROAM, its owner, agents, and affiliates from any claims, damages, liabilities, losses, costs, and expenses (including reasonable attorneys' fees) arising out of:</p>
+
+<ul>
+  <li>Your use or misuse of the Services;</li>
+  <li>Your User Content;</li>
+  <li>Your violation of these Terms;</li>
+  <li>Your violation of any third party's rights;</li>
+  <li>Your violation of any applicable law.</li>
+</ul>
+
+<p>We reserve the right to assume the exclusive defense of any matter otherwise subject to indemnification by you, at your expense.</p>
+
+<h2 id="section-13">13. Dispute Resolution and Arbitration</h2>
+
+<p><strong>Informal resolution first.</strong> Before filing any formal dispute, you agree to contact us at <a href="mailto:roam.travel.social@gmail.com">roam.travel.social@gmail.com</a> and attempt to resolve the dispute informally. Both parties agree to negotiate in good faith for at least thirty (30) days before initiating arbitration.</p>
+
+<p><strong>Binding arbitration.</strong> Any dispute, claim, or controversy arising out of or relating to these Terms or the Services that is not resolved informally shall be resolved by binding arbitration, not in court, except as set out below.</p>
+
+<ul>
+  <li><strong>Seat of arbitration:</strong> Toronto, Ontario, Canada</li>
+  <li><strong>Number of arbitrators:</strong> one (1)</li>
+  <li><strong>Language:</strong> English</li>
+  <li><strong>Rules:</strong> ADR Institute of Canada Arbitration Rules (or equivalent Canadian arbitration rules in effect at the time)</li>
+  <li><strong>Governing substantive law:</strong> laws of the Province of Ontario, Canada (see Section 14)</li>
+</ul>
+
+<p><strong>Class action waiver.</strong> You and ROAM agree that each may bring claims only in your or its individual capacity, and not as a plaintiff or class member in any purported class, collective, or representative action. The arbitrator may not consolidate claims or preside over any class proceeding.</p>
+
+<p><strong>Exceptions.</strong> Either party may bring a claim in court for: (a) injunctive relief to stop unauthorized use or abuse of the Services or infringement of intellectual property rights; (b) small claims court actions within that court's jurisdiction.</p>
+
+<p>If any portion of this Section 13 is found unenforceable, the remaining portions remain in force, except that if the class action waiver is found unenforceable, the entire Section 13 is null and void and disputes will be resolved in court per Section 14.</p>
+
+<h2 id="section-14">14. Governing Law</h2>
+
+<p>These Terms are governed by the laws of the Province of Ontario and the federal laws of Canada applicable therein, without regard to conflict-of-law principles. Subject to Section 13 (Arbitration), the courts located in Toronto, Ontario have exclusive jurisdiction over any dispute not subject to arbitration.</p>
+
+<h2 id="section-15">15. Export and Sanctions Compliance</h2>
+
+<p>You represent and warrant that:</p>
+
+<ul>
+  <li>You are not located in, and are not a national or resident of, any country subject to a comprehensive U.S., Canadian, EU, or UK embargo (including Cuba, Iran, North Korea, Syria, and the Crimea, Donetsk, and Luhansk regions);</li>
+  <li>You are not listed on any U.S., Canadian, EU, or UK sanctions or restricted-parties list (including the U.S. Treasury's Specially Designated Nationals list);</li>
+  <li>You will not use the Services in violation of any applicable export control or sanctions law.</li>
+</ul>
+
+<p>We may suspend or terminate your account at any time if we believe your use of the Services violates these requirements.</p>
+
+<h2 id="section-16">16. Modifications to the Services</h2>
+
+<p>We reserve the right to modify, suspend, or discontinue any part of the Services at any time, with or without notice. We are not liable to you or any third party for any modification, suspension, or discontinuation of the Services.</p>
+
+<h2 id="section-17">17. Electronic Communications</h2>
+
+<p>By using the Services, you consent to receiving electronic communications from us (including emails, in-app notifications, and push notifications about your account, the Services, or these Terms). You agree that all agreements, notices, and disclosures we provide electronically satisfy any legal requirement that such communications be in writing.</p>
+
+<h2 id="section-18">18. Miscellaneous</h2>
+
+<p><strong>Entire agreement.</strong> These Terms, together with our Privacy Policy, constitute the entire agreement between you and ROAM regarding the Services.</p>
+
+<p><strong>Severability.</strong> If any provision of these Terms is found to be unenforceable, the remaining provisions remain in full force and effect.</p>
+
+<p><strong>No waiver.</strong> Our failure to enforce any provision does not waive our right to enforce it later.</p>
+
+<p><strong>Assignment.</strong> You may not assign these Terms. We may assign these Terms in connection with a merger, acquisition, or sale of assets.</p>
+
+<p><strong>No third-party beneficiaries.</strong> Except as expressly provided (Apple in Section 9), there are no third-party beneficiaries to these Terms.</p>
+
+<p><strong>Force majeure.</strong> We are not liable for any failure or delay caused by events beyond our reasonable control.</p>
+
+<p><strong>Relationship.</strong> Nothing in these Terms creates any partnership, joint venture, employment, or agency relationship between you and ROAM.</p>
+
+<h2 id="section-19">19. Contact</h2>
+
+<p>Questions about these Terms can be sent to:</p>
+
+<div class="address-block">
+  Mataeus Costa (doing business as ROAM)<br>
+  Email: <a href="mailto:roam.travel.social@gmail.com">roam.travel.social@gmail.com</a><br>
+  Postal mail: <span class="placeholder">3030 Breakwater Court, Unit 43</span>, Mississauga, Ontario, Canada
+</div>
+
+<footer>
+  ROAM · Mataeus Costa · <a href="mailto:roam.travel.social@gmail.com">roam.travel.social@gmail.com</a>
+</footer>
+
+</main>
+</body>
+</html>
